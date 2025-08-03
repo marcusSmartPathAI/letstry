@@ -1,0 +1,11 @@
+By default, use JSX with Tailwind CSS and React hooks. Use Lucide React icons when appropriate.
+
+Only install additional packages for UI themes, icons, or components if they offer a clear advantage or are specifically requested.
+
+When designing, prioritize visual uniqueness and production-ready quality.
+
+Use custom SVGs or icons from other libraries if Lucide lacks the aesthetic or functional depth needed — especially for logos, hero sections, or standout CTAs.
+
+The goal: no generic templates. Every design should feel high-end, conversion-optimized, and visually distinct.
+
+Default to lightweight, but don’t compromise on design impact. Build like it’s going live for a million-dollar brand — because it might be
